@@ -2,7 +2,7 @@
 
 **[Скачать последнюю версию GeoDraft для Windows](https://github.com/velkomi/geodraft/releases/latest)**
 
-На странице релиза откройте раздел **Assets** и нажмите на файл с окончанием **-Setup.exe**. [Скачать установщик версии 1.0.36 напрямую (.exe)](https://github.com/velkomi/geodraft/releases/download/v1.0.36/GeoDraft-1.0.36-Setup.exe).
+На странице релиза откройте раздел **Assets** и нажмите на файл с окончанием **-Setup.exe**. [Скачать установщик версии 1.0.37 напрямую (.exe)](https://github.com/velkomi/geodraft/releases/download/v1.0.37/GeoDraft-1.0.37-Setup.exe).
 
 ## Установка в Windows
 
